@@ -1,0 +1,19 @@
+# Secrets — never commit real API keys
+.env
+
+# Runtime logs (the curated sample_logs/ folder is intentionally committed)
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

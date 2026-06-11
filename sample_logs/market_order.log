@@ -1,0 +1,5 @@
+2026-06-11 18:59:58,872 | DEBUG    | bot.client | Initialised client for base_url=https://testnet.binancefuture.com
+2026-06-11 18:59:58,873 | INFO     | bot.orders | Placing BUY MARKET order for BTCUSDT qty=0.01
+2026-06-11 18:59:58,873 | INFO     | bot.client | REQUEST  POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.01', 'type': 'MARKET', 'timestamp': 1781184598873, 'recvWindow': 5000, 'signature': '***'}
+2026-06-11 18:59:59,624 | INFO     | bot.client | RESPONSE POST /fapi/v1/order -> HTTP 200 body={'orderId': 14779788088, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'skLHZDOT074RspKlyEiOIk', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781184599698}
+2026-06-11 18:59:59,624 | INFO     | bot.orders | Order accepted: orderId=14779788088 status=NEW
